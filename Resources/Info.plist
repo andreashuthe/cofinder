@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>CoFinder</string>
+    <key>CFBundleDisplayName</key><string>CoFinder</string>
+    <key>CFBundleIdentifier</key><string>local.cofinder.app</string>
+    <key>CFBundleExecutable</key><string>CoFinder</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleDevelopmentRegion</key><string>de</string>
+    <key>CFBundleLocalizations</key><array><string>de</string></array>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSDesktopFolderUsageDescription</key><string>CoFinder zeigt und verwaltet die Dateien auf deinem Schreibtisch.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>CoFinder zeigt und verwaltet deine Dokumente.</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>CoFinder zeigt und verwaltet deine Downloads.</string>
+    <key>NSRemovableVolumesUsageDescription</key><string>CoFinder zeigt und verwaltet Dateien auf externen Laufwerken.</string>
+    <key>NSNetworkVolumesUsageDescription</key><string>CoFinder zeigt und verwaltet Dateien auf Netzlaufwerken.</string>
+</dict>
+</plist>

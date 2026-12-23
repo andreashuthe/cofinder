@@ -1,0 +1,7 @@
+.build/
+dist/
+.DS_Store
+.swiftpm/
+.cf_test
+.idea/
+Claude outputs/
