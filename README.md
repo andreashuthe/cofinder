@@ -61,3 +61,9 @@ macOS fragt beim ersten Öffnen von Schreibtisch, Dokumente und Downloads nach. 
 - Archive sind nur lesbar. Passwortgeschützte Archive öffnen sich nicht.
 - Dateien, die du mit F4 aus einem Archiv öffnest, sind Kopien. Änderungen landen nicht im Archiv.
 - Word- und Excel-Dateien durchsucht die Inhaltssuche nicht, PDF und Textdateien schon.
+
+## Lizenz
+
+CoFinder steht unter der [MIT-Lizenz](LICENSE). highlight.js und die mitgelieferten Themes haben eigene Lizenzen, siehe [`Resources/Highlight/LICENSE-highlightjs.txt`](Resources/Highlight/LICENSE-highlightjs.txt).
+
+CoFinder ist ein unabhängiges Projekt und steht in keiner Verbindung zu Apple. Finder und macOS sind Marken von Apple Inc.
